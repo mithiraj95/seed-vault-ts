@@ -6,7 +6,7 @@
   "author": "Algorand Ecosystem",
   "repository": {
     "type": "git",
-    "url": "https://github.com/algorandecosystem/seed-vault-ts.git"
+    "url": "https://github.com/mithiraj95/seed-vault-ts.git"
   },
   "type": "module",
   "sideEffects": false,
